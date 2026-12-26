@@ -1,7 +1,7 @@
 {
   "profile": {
     "brand": "BFTawfik;",
-    "fullName": "Bishoy Farouk Tawfik",
+    "fullName": "Bishoy Farouk Tawfik Khalil",
     "roleLine": "Senior Technical Lead · People Manager · DevOps SPOC",
     "heroHeadline": "Leading web architecture, engineering teams & delivery.",
     "heroSummary": "Based in Cairo, Egypt. Programming since 2008, owning systems end to end — from React/Next.js architecture to growing engineers and CI/CD release reliability.",
@@ -56,7 +56,10 @@
       "title": "Estatebook",
       "order": 22,
       "kind": "Production Platform",
-      "categories": ["production", "typescript"],
+      "categories": [
+        "production",
+        "typescript"
+      ],
       "accentDark": "#38bdf8",
       "accentLight": "#0369a1",
       "imagePath": "./img/projects/estatebook/8-line-height.jpg",
@@ -65,14 +68,26 @@
       "summary": "Real estate discovery platform built with Next.js App Router, SSR, SEO architecture, TanStack Query, and Zustand.",
       "architecture": "Server-rendered App Router pages paired with client-side TanStack Query caching and Zustand state for search, filters, and property exploration. Structured for strong Core Web Vitals and organic SEO indexing.",
       "leadership": "Editable scope: add [team size], [your role], [CI/CD & release setup], and [measurable SEO or conversion win].",
-      "tags": ["TypeScript", "Next.js", "App Router", "SSR", "SEO", "React Query", "Zustand", "Tailwind"]
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "App Router",
+        "SSR",
+        "SEO",
+        "React Query",
+        "Zustand",
+        "Tailwind"
+      ]
     },
     {
       "id": "digiperf",
       "title": "PMI Digiperf",
       "order": 21,
       "kind": "Enterprise Micro-Frontend",
-      "categories": ["production", "typescript"],
+      "categories": [
+        "production",
+        "typescript"
+      ],
       "accentDark": "#6cb8f0",
       "accentLight": "#1d5f9e",
       "imagePath": "./img/projects/digiperf/8-line-height.jpg",
@@ -81,14 +96,24 @@
       "summary": "Data-intensive enterprise application built as a Single-SPA React micro-frontend with React Query, React Table, Redux, and Formik.",
       "architecture": "Composed as an independently deployable Single-SPA React micro-frontend handling high-density operational tables, server-state synchronization via React Query, Redux slices, and validated Formik workflows.",
       "leadership": "Editable scope: add [squad/stakeholder coordination], [independent deploy cadence], and [reliability/MTTR impact].",
-      "tags": ["TypeScript", "React", "Single-SPA", "React Query", "React Table", "Redux", "Formik"]
+      "tags": [
+        "TypeScript",
+        "React",
+        "Single-SPA",
+        "React Query",
+        "React Table",
+        "Redux",
+        "Formik"
+      ]
     },
     {
       "id": "sallab",
       "title": "El-Sallab",
       "order": 20,
       "kind": "E-Commerce Platform",
-      "categories": ["production"],
+      "categories": [
+        "production"
+      ],
       "accentDark": "#e11d24",
       "accentLight": "#c8181e",
       "imagePath": "./img/projects/sallab/8-line-height.jpg",
@@ -97,14 +122,24 @@
       "summary": "Commercial storefront delivering structured product browsing and responsive shopping flows using React, React Router, and Sass.",
       "architecture": "Modular React storefront organized around reusable catalog, search, and navigation components with Sass styling and Node.js-backed tooling.",
       "leadership": "Editable scope: add [delivery ownership], [cross-team alignment with backend/design], and [release workflow].",
-      "tags": ["JavaScript", "React", "React Router", "Node.js", "Sass", "HTML5", "CSS"]
+      "tags": [
+        "JavaScript",
+        "React",
+        "React Router",
+        "Node.js",
+        "Sass",
+        "HTML5",
+        "CSS"
+      ]
     },
     {
       "id": "tseppas",
       "title": "Tseppas Beta",
       "order": 19,
       "kind": "Retail Web App",
-      "categories": ["production"],
+      "categories": [
+        "production"
+      ],
       "accentDark": "#f7a432",
       "accentLight": "#b46409",
       "imagePath": "./img/projects/tseppas/8-line-height.jpg",
@@ -113,14 +148,25 @@
       "summary": "Customer-facing retail beta experience built on React, React Router, and modular Sass styling.",
       "architecture": "Componentized React SPA prepared for UAT staging environments and iterative retail rollout.",
       "leadership": "Editable scope: add [UAT/release coordination], [QA feedback loop], and [deployment pipeline details].",
-      "tags": ["JavaScript", "React", "React Router", "Node.js", "Sass", "HTML5", "CSS"]
+      "tags": [
+        "JavaScript",
+        "React",
+        "React Router",
+        "Node.js",
+        "Sass",
+        "HTML5",
+        "CSS"
+      ]
     },
     {
       "id": "kindagames",
       "title": "Kinda Games",
       "order": 18,
       "kind": "TypeScript Web App",
-      "categories": ["typescript", "games"],
+      "categories": [
+        "typescript",
+        "games"
+      ],
       "accentDark": "#4893cc",
       "accentLight": "#1e6fa0",
       "imagePath": "./img/projects/kindagames/8-line-height.jpg",
@@ -129,14 +175,23 @@
       "summary": "Typed React game portal exploring clean routing, component composition, and responsive Sass layout.",
       "architecture": "Self-directed TypeScript + React codebase emphasizing strict props typing and reusable card/route patterns.",
       "leadership": "Independent R&D project — used to test typed architecture patterns before adopting them across larger team repos.",
-      "tags": ["TypeScript", "React", "React Router", "Sass", "GitHub"]
+      "tags": [
+        "TypeScript",
+        "React",
+        "React Router",
+        "Sass",
+        "GitHub"
+      ]
     },
     {
       "id": "elegantgames",
       "title": "Elegant Games",
       "order": 17,
       "kind": "TypeScript Web App",
-      "categories": ["typescript", "games"],
+      "categories": [
+        "typescript",
+        "games"
+      ],
       "accentDark": "#38bdf8",
       "accentLight": "#0369a1",
       "imagePath": "./img/projects/elegantgames/8-line-height.jpg",
@@ -145,22 +200,174 @@
       "summary": "Companion TypeScript + React game showcase focused on clean UI presentation and client-side routing.",
       "architecture": "Lightweight client-side SPA exploring clean SCSS organization, routing, and modular React composition.",
       "leadership": "Independent R&D project exploring UI polish and TypeScript ergonomics.",
-      "tags": ["TypeScript", "React", "React Router", "Sass", "GitHub"]
+      "tags": [
+        "TypeScript",
+        "React",
+        "React Router",
+        "Sass",
+        "GitHub"
+      ]
     }
   ],
   "archiveProjects": [
-    { "id": "homeetal", "title": "Homeetal", "order": 17, "kind": "Retail", "color": "#2b7bc0", "tags": ["React", "Sass"], "liveUrl": "", "githubUrl": "" },
-    { "id": "platino", "title": "Platino", "order": 16, "kind": "Retail", "color": "#0284c7", "tags": ["React", "Sass"], "liveUrl": "", "githubUrl": "" },
-    { "id": "rasport", "title": "Ra-Sport Beta", "order": 15, "kind": "Retail", "color": "#2b7bc0", "tags": ["React", "Sass"], "liveUrl": "", "githubUrl": "" },
-    { "id": "levis", "title": "Levi's Storefront", "order": 14, "kind": "Retail", "color": "#d41c22", "tags": ["React", "Sass"], "liveUrl": "", "githubUrl": "" },
-    { "id": "bftawfikbot2", "title": "Twitter Bot 2", "order": 13, "kind": "Node.js Bot", "color": "#0284c7", "tags": ["Node.js", "Twitter API"], "liveUrl": "https://twitter.com/2Bftawfik", "githubUrl": "https://github.com/bftawfik/Twitter_Bot_Tutorial_Node.js_and_Processing" },
-    { "id": "myportfolio-v1", "title": "Portfolio v1 (Legacy)", "order": 12, "kind": "React 16", "color": "#d41c22", "tags": ["React", "Sass", "Firebase"], "liveUrl": "https://bftawfik.github.io", "githubUrl": "https://github.com/bftawfik/myPortfolio" },
-    { "id": "spacewar", "title": "Space War Game", "order": 10, "kind": "HTML5 Game", "color": "#e5921c", "tags": ["Canvas", "JavaScript"], "liveUrl": "https://bftawfik.github.io/old-game-space-war/", "githubUrl": "https://github.com/bftawfik/old-game-space-war" },
-    { "id": "redridinghood", "title": "Red Riding Hood Game", "order": 9, "kind": "HTML5 Game", "color": "#e5921c", "tags": ["Canvas", "JavaScript"], "liveUrl": "https://bftawfik.github.io/old-game-red-riding-hood/", "githubUrl": "https://github.com/bftawfik/old-game-red-riding-hood" },
-    { "id": "piratesescape", "title": "Pirates Escape Game", "order": 8, "kind": "HTML5 Game", "color": "#e5921c", "tags": ["Canvas", "JavaScript"], "liveUrl": "https://bftawfik.github.io/old-game-pirates-escape/", "githubUrl": "https://github.com/bftawfik/old-game-pirates-escape" },
-    { "id": "mvctodos", "title": "MVC Todos", "order": 5, "kind": "Web App", "color": "#1d5f9e", "tags": ["JavaScript", "HTML5"], "liveUrl": "https://bftawfik.github.io/mvcTodos/", "githubUrl": "https://github.com/bftawfik/mvcTodos" },
-    { "id": "memory-phaser", "title": "Memory Game (Phaser.js)", "order": 4, "kind": "HTML5 Game", "color": "#e5921c", "tags": ["Phaser.js", "JavaScript"], "liveUrl": "https://bftawfik.github.io/old-game-memory/", "githubUrl": "https://github.com/bftawfik/old-game-memory" },
-    { "id": "canvasclock", "title": "Canvas Clock", "order": 1, "kind": "Experiment", "color": "#0284c7", "tags": ["Canvas", "Pug", "Sass"], "liveUrl": "https://bftawfik.github.io/canvasClock/", "githubUrl": "https://github.com/bftawfik/canvasClock" }
+    {
+      "id": "homeetal",
+      "title": "Homeetal",
+      "order": 17,
+      "kind": "Retail",
+      "color": "#2b7bc0",
+      "tags": [
+        "React",
+        "Sass"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "platino",
+      "title": "Platino",
+      "order": 16,
+      "kind": "Retail",
+      "color": "#0284c7",
+      "tags": [
+        "React",
+        "Sass"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "rasport",
+      "title": "Ra-Sport Beta",
+      "order": 15,
+      "kind": "Retail",
+      "color": "#2b7bc0",
+      "tags": [
+        "React",
+        "Sass"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "levis",
+      "title": "Levi's Storefront",
+      "order": 14,
+      "kind": "Retail",
+      "color": "#d41c22",
+      "tags": [
+        "React",
+        "Sass"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "bftawfikbot2",
+      "title": "Twitter Bot 2",
+      "order": 13,
+      "kind": "Node.js Bot",
+      "color": "#0284c7",
+      "tags": [
+        "Node.js",
+        "Twitter API"
+      ],
+      "liveUrl": "https://twitter.com/2Bftawfik",
+      "githubUrl": "https://github.com/bftawfik/Twitter_Bot_Tutorial_Node.js_and_Processing"
+    },
+    {
+      "id": "myportfolio-v1",
+      "title": "Portfolio v1 (Legacy)",
+      "order": 12,
+      "kind": "React 16",
+      "color": "#d41c22",
+      "tags": [
+        "React",
+        "Sass",
+        "Firebase"
+      ],
+      "liveUrl": "https://bftawfik.github.io",
+      "githubUrl": "https://github.com/bftawfik/myPortfolio"
+    },
+    {
+      "id": "spacewar",
+      "title": "Space War Game",
+      "order": 10,
+      "kind": "HTML5 Game",
+      "color": "#e5921c",
+      "tags": [
+        "Canvas",
+        "JavaScript"
+      ],
+      "liveUrl": "https://bftawfik.github.io/old-game-space-war/",
+      "githubUrl": "https://github.com/bftawfik/old-game-space-war"
+    },
+    {
+      "id": "redridinghood",
+      "title": "Red Riding Hood Game",
+      "order": 9,
+      "kind": "HTML5 Game",
+      "color": "#e5921c",
+      "tags": [
+        "Canvas",
+        "JavaScript"
+      ],
+      "liveUrl": "https://bftawfik.github.io/old-game-red-riding-hood/",
+      "githubUrl": "https://github.com/bftawfik/old-game-red-riding-hood"
+    },
+    {
+      "id": "piratesescape",
+      "title": "Pirates Escape Game",
+      "order": 8,
+      "kind": "HTML5 Game",
+      "color": "#e5921c",
+      "tags": [
+        "Canvas",
+        "JavaScript"
+      ],
+      "liveUrl": "https://bftawfik.github.io/old-game-pirates-escape/",
+      "githubUrl": "https://github.com/bftawfik/old-game-pirates-escape"
+    },
+    {
+      "id": "mvctodos",
+      "title": "MVC Todos",
+      "order": 5,
+      "kind": "Web App",
+      "color": "#1d5f9e",
+      "tags": [
+        "JavaScript",
+        "HTML5"
+      ],
+      "liveUrl": "https://bftawfik.github.io/mvcTodos/",
+      "githubUrl": "https://github.com/bftawfik/mvcTodos"
+    },
+    {
+      "id": "memory-phaser",
+      "title": "Memory Game (Phaser.js)",
+      "order": 4,
+      "kind": "HTML5 Game",
+      "color": "#e5921c",
+      "tags": [
+        "Phaser.js",
+        "JavaScript"
+      ],
+      "liveUrl": "https://bftawfik.github.io/old-game-memory/",
+      "githubUrl": "https://github.com/bftawfik/old-game-memory"
+    },
+    {
+      "id": "canvasclock",
+      "title": "Canvas Clock",
+      "order": 1,
+      "kind": "Experiment",
+      "color": "#0284c7",
+      "tags": [
+        "Canvas",
+        "Pug",
+        "Sass"
+      ],
+      "liveUrl": "https://bftawfik.github.io/canvasClock/",
+      "githubUrl": "https://github.com/bftawfik/canvasClock"
+    }
   ],
   "leadership": {
     "peopleIntro": "Currently managing [X direct reports] across [squad / domain] with end-to-end delivery ownership.",
@@ -287,20 +494,96 @@
     ]
   },
   "quotes": [
-    { "id": "forbes", "body": "Failure Is Success If We Learn From It.", "owner": "Malcolm Forbes" },
-    { "id": "teaching", "body": "Never Stop Learning, Because Life Never Stops Teaching.", "owner": "" },
-    { "id": "mistakes", "body": "You'll Never Learn If You Don't Make Mistakes.", "owner": "" },
-    { "id": "angelou", "body": "I've Learned That I Still Have A Lot To Learn.", "owner": "Maya Angelou" },
-    { "id": "maxwell", "body": "Sometimes You Win, Sometimes You Learn.", "owner": "John C. Maxwell" },
-    { "id": "kiyosaki", "body": "Don't Waste A Good Mistake. Learn From It.", "owner": "Robert Kiyosaki" },
-    { "id": "gandhi", "body": "Live As If You Were To Die Tomorrow. Learn As If You Were To Live Forever.", "owner": "Mahatma Gandhi" }
+    {
+      "id": "forbes",
+      "body": "Failure Is Success If We Learn From It.",
+      "owner": "Malcolm Forbes"
+    },
+    {
+      "id": "teaching",
+      "body": "Never Stop Learning, Because Life Never Stops Teaching.",
+      "owner": ""
+    },
+    {
+      "id": "mistakes",
+      "body": "You'll Never Learn If You Don't Make Mistakes.",
+      "owner": ""
+    },
+    {
+      "id": "angelou",
+      "body": "I've Learned That I Still Have A Lot To Learn.",
+      "owner": "Maya Angelou"
+    },
+    {
+      "id": "maxwell",
+      "body": "Sometimes You Win, Sometimes You Learn.",
+      "owner": "John C. Maxwell"
+    },
+    {
+      "id": "kiyosaki",
+      "body": "Don't Waste A Good Mistake. Learn From It.",
+      "owner": "Robert Kiyosaki"
+    },
+    {
+      "id": "gandhi",
+      "body": "Live As If You Were To Die Tomorrow. Learn As If You Were To Live Forever.",
+      "owner": "Mahatma Gandhi"
+    }
   ],
   "contacts": [
-    { "id": "linkedin", "label": "LinkedIn", "href": "https://www.linkedin.com/in/bftawfik", "accent": "#4893cc", "accentVar": "var(--pf-accent-blue)", "external": true, "secondaryText": "" },
-    { "id": "github", "label": "GitHub", "href": "https://github.com/bftawfik", "accent": "#38bdf8", "accentVar": "var(--pf-accent-sky)", "external": true, "secondaryText": "" },
-    { "id": "twitter", "label": "X / Twitter", "href": "https://twitter.com/BFTawfik", "accent": "#4893cc", "accentVar": "var(--pf-accent-blue)", "external": true, "secondaryText": "" },
-    { "id": "codepen", "label": "CodePen", "href": "https://www.codepen.io/bftawfik", "accent": "#e11d24", "accentVar": "var(--pf-accent-red-text)", "external": true, "secondaryText": "" },
-    { "id": "freecodecamp", "label": "freeCodeCamp", "href": "https://www.freecodecamp.org/bftawfik", "accent": "#3ec48d", "accentVar": "var(--pf-accent-green)", "external": true, "secondaryText": "" },
-    { "id": "phone", "label": "Phone", "href": "tel:+201227633600", "accent": "#f7a432", "accentVar": "var(--pf-accent-amber)", "external": false, "secondaryText": "+2 012 2763 3600" }
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/bftawfik",
+      "accent": "#4893cc",
+      "accentVar": "var(--pf-accent-blue)",
+      "external": true,
+      "secondaryText": ""
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "href": "https://github.com/bftawfik",
+      "accent": "#38bdf8",
+      "accentVar": "var(--pf-accent-sky)",
+      "external": true,
+      "secondaryText": ""
+    },
+    {
+      "id": "twitter",
+      "label": "X / Twitter",
+      "href": "https://twitter.com/BFTawfik",
+      "accent": "#4893cc",
+      "accentVar": "var(--pf-accent-blue)",
+      "external": true,
+      "secondaryText": ""
+    },
+    {
+      "id": "codepen",
+      "label": "CodePen",
+      "href": "https://www.codepen.io/bftawfik",
+      "accent": "#e11d24",
+      "accentVar": "var(--pf-accent-red-text)",
+      "external": true,
+      "secondaryText": ""
+    },
+    {
+      "id": "freecodecamp",
+      "label": "freeCodeCamp",
+      "href": "https://www.freecodecamp.org/bftawfik",
+      "accent": "#3ec48d",
+      "accentVar": "var(--pf-accent-green)",
+      "external": true,
+      "secondaryText": ""
+    },
+    {
+      "id": "phone",
+      "label": "Phone",
+      "href": "tel:+201227633600",
+      "accent": "#f7a432",
+      "accentVar": "var(--pf-accent-amber)",
+      "external": false,
+      "secondaryText": "+2 012 2763 3600"
+    }
   ]
 }
